@@ -1,1 +1,6 @@
-noor test build
+# noor — نسخة اختبار
+
+نسخة مبنية من تطبيق نور على GitHub Pages، عشان أداة الاختبار تقدر تفتحها (رابط files.instinct.com ورا فحص بوت بيمنع المتصفح الآلي).
+
+- دي نسخة للقياس بس، مش المصدر الرسمي.
+- الصفحة: https://mahmoudeissa13252-eng.github.io/noor/

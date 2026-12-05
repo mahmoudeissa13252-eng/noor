@@ -1,0 +1,15 @@
+{
+  "name": "wt",
+  "version": "1.0.0",
+  "description": "Free mobile web app tester: safe read-only crawl, checks, report, baseline compare",
+  "bin": {
+    "wt": "bin/wt.js"
+  },
+  "scripts": {
+    "start": "node bin/wt.js run"
+  },
+  "dependencies": {
+    "axe-core": "^4.14.1",
+    "playwright": "^1.65.2"
+  }
+}
